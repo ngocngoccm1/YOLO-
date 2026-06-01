@@ -66,6 +66,14 @@ Mo trinh duyet tai:
 http://localhost:8501
 ```
 
+Neu muon chay module doi soat san pham doc lap:
+
+```bash
+streamlit run run_product_matcher.py
+```
+
+Module nay khong dung chung luong annotation. Ban chon file Excel chuan, chon mot anh hoac folder anh, sau do bam `Run product matching`.
+
 ## 6. Cach annotate
 
 1. App se doc anh trong `data/raw_images`.
@@ -116,3 +124,45 @@ class_id x_center y_center width height
 ```
 
 Tat ca toa do duoc normalize tu 0 den 1 theo kich thuoc anh goc.
+
+## 8. Doi soat san pham voi Excel chuan
+
+Input:
+
+```txt
+File Excel chuan
+Mot anh hoac mot folder anh
+```
+
+Output:
+
+```txt
+product_matching_result.xlsx
+```
+
+Cot ket qua:
+
+```txt
+file_name
+image_path
+product_name_detected
+weight_detected
+matched_product_vi
+matched_product_en
+matched_weight
+match_score
+status
+reason
+processed_time
+```
+
+Trang thai:
+
+```txt
+MATCH
+POSSIBLE_MATCH
+NOT_FOUND
+ERROR
+```
+
+Ghi chu OCR: module co checkbox `Use OCR when available`. Neu muon OCR that su, may can cai them Tesseract OCR executable. Neu khong bat OCR, module van doi soat dua tren ten file anh.

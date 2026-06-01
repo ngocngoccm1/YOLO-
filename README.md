@@ -16,6 +16,12 @@ pip install -r requirements.txt
 streamlit run run_app.py
 ```
 
+Run the independent product matcher:
+
+```bash
+streamlit run run_product_matcher.py
+```
+
 Put source images in:
 
 ```txt
@@ -75,6 +81,12 @@ app/utils
 ```
 
 Small helpers for logging, file paths, directories, and safe image loading.
+
+```txt
+modules/product_matcher
+```
+
+Independent product reconciliation module. It loads a standard Excel catalog, extracts product candidates from image filenames and optional OCR, performs accent-insensitive fuzzy matching against Vietnamese/English names and weight, shows results in a separate Streamlit UI, and exports a new Excel result file without changing the source catalog.
 
 ## Config
 

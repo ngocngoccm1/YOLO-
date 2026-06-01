@@ -14,3 +14,4 @@ dataset/data.yaml
 data/raw_images/*
 !data/raw_images/.gitkeep
 *.log
+product_matching_result*.xlsx
