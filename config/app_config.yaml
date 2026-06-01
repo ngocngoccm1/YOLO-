@@ -1,0 +1,24 @@
+paths:
+  raw_images_dir: data/raw_images
+  dataset_images_dir: dataset/images/train
+  dataset_labels_dir: dataset/labels/train
+  metadata_dir: dataset/metadata
+  metadata_csv: dataset/metadata/products.csv
+  annotations_jsonl: dataset/metadata/annotations.jsonl
+  data_yaml: dataset/data.yaml
+
+dataset:
+  copy_images: true
+  split: train
+  class_id: 0
+  class_name: product_name
+
+app:
+  auto_advance_after_save: true
+  canvas_width: 900
+  image_extensions:
+    - .jpg
+    - .jpeg
+    - .png
+    - .bmp
+    - .webp

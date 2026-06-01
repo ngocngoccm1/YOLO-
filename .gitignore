@@ -1,0 +1,16 @@
+.venv/
+.codegraph/
+__pycache__/
+*.py[cod]
+.streamlit/
+.pytest_cache/
+dataset/images/train/*
+dataset/labels/train/*
+dataset/metadata/*
+dataset/data.yaml
+!dataset/images/train/.gitkeep
+!dataset/labels/train/.gitkeep
+!dataset/metadata/.gitkeep
+data/raw_images/*
+!data/raw_images/.gitkeep
+*.log
